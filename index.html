@@ -470,14 +470,11 @@ footer b { color: var(--ink2); }
             </div>
             <div class="msg alert">
               🛡️ <b>RATE DROP &mdash; Shangri-La Rasa Sentosa</b><br>
-              📅 You booked: 12&ndash;15 Dec &middot; 2 rooms<br>
-              <br>
-              Paid: S$328/night<br>
-              Now: <b>S$289</b>/night <span class="green">🔻S$39 (-12%)</span><br>
-              <br>
+              📅 12&ndash;15 Dec &middot; 2 rooms<br>
+              Paid S$328 &rarr; <b>S$289</b>/night <span class="green">🔻S$39 (-12%)</span><br>
               ✅ Cancel + rebook saves <span class="green">S$234 total</span><br>
-              &nbsp;&nbsp;(new 2-room total S$1,734 vs S$1,968 paid)
-              <span class="tgkb" aria-hidden="true"><span class="k1">🔎 Rebook at Agoda</span><span>📌 Keep booking</span><span>🔁 Re-check</span></span>
+              (S$1,734 vs S$1,968)
+              <span class="tgkb" aria-hidden="true"><span class="k1">Book S$289</span><span>Compare</span></span>
               <span class="meta">07:32</span>
             </div>
           </div>
@@ -522,7 +519,9 @@ footer b { color: var(--ink2); }
       <p class="caption center">And every morning at 09:00, the digest &mdash; exactly as it lands:</p>
       <div class="dealcard">📬 Rate Guard digest — 12 Nov
 🛡️ Shangri-La Rasa Sentosa · 12–15 Dec — <span class="drop">🔻 down to S$322/night</span> (paid S$328)
-🎯 Parkroyal Collection Marina Bay · 12–15 Dec — 💰 S$298/night — steady vs 30d median</div>
+🎯 Parkroyal Collection Marina Bay · 12–15 Dec — 💰 S$298/night — steady vs 30d median
+[Book S$322 · Shangri-La Rasa…] [Compare]
+[Book S$298 · Parkroyal Collection…] [Compare]</div>
     </div>
   </div>
 </section>
@@ -626,13 +625,9 @@ footer b { color: var(--ink2); }
     <div class="showcase rv">
       <p class="caption center">The alert, exactly as it lands in your chat:</p>
       <div class="dealcard">🛡️ RATE DROP — Shangri-La Rasa Sentosa
-📅 You booked: 12–15 Dec · 2 rooms
-
-Paid:     S$328/night
-Now:      S$289/night   <span class="drop">🔻S$39 (-12%)</span>
-
-✅ <span class="save">Cancel + rebook saves S$234 total</span>
-   (new 2-room total S$1,734 vs S$1,968 paid)<span class="dealbtns"><span class="primary">🔎 Rebook at Agoda</span><span>📌 Keep booking</span><span>🔁 Re-check</span></span></div>
+📅 12–15 Dec · 2 rooms
+Paid S$328 → S$289/night <span class="drop">🔻S$39 (-12%)</span>
+✅ <span class="save">Cancel + rebook saves S$234 total</span> (S$1,734 vs S$1,968)<span class="dealbtns"><span class="primary">Book S$289</span><span>Compare</span></span></div>
     </div>
   </div>
 </section>
@@ -690,12 +685,12 @@ Block rate: <b>S$348</b>/night (was S$310)
         <a class="pill pill-outline-dark" href="https://t.me/rateguardian_bot">Start free</a>
       </div>
       <div class="plan premium rv d1">
-        <p class="tier-tag">Unlimited watches</p>
+        <p class="tier-tag">10 active watches</p>
         <h3>Premium</h3>
         <div class="price">SG$49 <small>/year</small></div>
         <span class="stars">★ 2,600 Stars · paid in-chat</span>
         <ul>
-          <li>Unlimited watches <span class="no">(soft cap 10/user)</span></li>
+          <li>10 active watches</li>
           <li>Instant alerts &mdash; pushed the moment a sweep detects the drop</li>
           <li>✅ Guard (post-booking rebook math)</li>
           <li>✅ Wedding mode (rooms × dates × budget)</li>
@@ -771,6 +766,10 @@ Block rate: <b>S$348</b>/night (was S$310)
       <p>They&rsquo;re real observed rates from public search, sampled daily &mdash;
       but hotels/OTAs show different prices by moment, room, and device. Treat our
       numbers as a strong signal, then verify at the link before you act.</p>
+      <p>Book opens an observed OTA rate link for the card. Search means a direct
+      rate link was unavailable, so we open an OTA search instead. Compare opens
+      Google Travel Hotels for the property, with rates across providers. Check
+      your dates, room and final price before acting &mdash; we never book for you.</p>
     </details>
     <details class="rv">
       <summary>What do I forward?</summary>
@@ -788,6 +787,12 @@ Block rate: <b>S$348</b>/night (was S$310)
       <summary>Free vs paid?</summary>
       <p>Free: one watch, alerts batched daily. SG$49/yr: instant alerts, ten
       watches, wedding mode, weekly savings report.</p>
+      <p>/stop pauses active watches without deleting them; /resume restores them
+      oldest-first within your plan&rsquo;s limit (one active watch free, ten
+      premium). /watches lets you mute or unmute one watch; Unmute respects the
+      same limit. Dated mutes lift in the daily expiry pass when there is room;
+      /stop pauses never auto-resume. Inactive watches archive after 90 days and
+      delete 30 days later. /delete erases your data instead.</p>
     </details>
     <details class="rv">
       <summary>How do I pay?</summary>
