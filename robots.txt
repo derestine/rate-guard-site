@@ -1,0 +1,9 @@
+# Crawlers fetch robots.txt from the host root only.
+# On this GitHub Pages project site they request
+# https://derestine.github.io/robots.txt and do not read this file at
+# https://derestine.github.io/rate-guard-site/robots.txt.
+# These rules apply if a custom domain serves this project at the host root.
+User-agent: *
+Allow: /
+
+Sitemap: https://derestine.github.io/rate-guard-site/sitemap.xml
